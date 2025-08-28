@@ -1,0 +1,5 @@
+{
+  "name": "Chibuike Translator",
+  "description": "A frontend-only translation app that uses the LibreTranslate API to provide text translations across all major world languages. Users can quickly translate text, save history locally, and access translations in a clean, modern interface.",
+  "requestFramePermissions": []
+}
